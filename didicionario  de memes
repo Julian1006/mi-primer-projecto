@@ -1,0 +1,39 @@
+meme_dict = {
+    "CRINGE": "Algo extremadamente incómodo, raro o vergonzoso.",
+    "LOL": "Reírse en voz alta; algo muy gracioso.",
+    "OMG": "Expresa sorpresa o impacto.",
+    "WTF": "Expresa confusión o sorpresa fuerte.",
+    "NPC": "Persona que actúa sin personalidad.",
+    "POV": "Tu punto de vista.",
+    "DRIP": "Tener estilo o ropa elegante.",
+    "GOAT": "El mejor de todos los tiempos.",
+    "BRO": "Expresión de shock o molestia.",
+    "SIGMA": "Persona fuerte e independiente.",
+    "SUS": "Sospechoso.",
+    "NOOB": "Novato.",
+    "PRO": "Jugador experto.",
+    "RIZZ": "Habilidad para coquetear.",
+    "BASED": "Ser auténtico.",
+    "SKIBIDI": "Meme absurdo sin significado.",
+    "GYATT": "Expresión de sorpresa.",
+}
+
+# Mostrar SOLO las palabras al inicio
+print("========== PALABRAS DISPONIBLES ==========")
+for palabra in meme_dict.keys():
+    print(palabra)
+print("==========================================")
+print("Escribe una palabra en MAYÚSCULAS o SALIR.")
+print("==========================================")
+
+while True:
+    word = input("\nEscribe una palabra: ")
+
+    if word == "SALIR":
+        print("¡Hasta luego crack! ")
+        break
+
+    if word in meme_dict:
+        print("➡", meme_dict[word])
+    else:
+        print(" Esa palabra no está en el diccionario.")
